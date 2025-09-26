@@ -1,0 +1,35 @@
+### Health check
+GET http://localhost:8080/apphealth/ping
+
+### Create character
+POST http://localhost:8080/character
+Content-Type: application/json
+
+{
+  "name": "Baldur",
+  "healthPoints": 8,
+  "strengthPoints": 9,
+  "armorPoints": 1
+}
+
+### Create character with empty name
+POST http://localhost:8080/character
+Content-Type: application/json
+
+{
+  "healthPoints": 8,
+  "strengthPoints": 9,
+  "armorPoints": 1
+}
+
+### Get current character
+GET http://localhost:8080/character
+
+### Start an event (requires an existing character)
+PUT http://localhost:8080/event
+
+### Make a choice on current event: option 1
+POST http://localhost:8080/event/1
+
+### Make a choice on current event: option 2
+POST http://localhost:8080/event/2
