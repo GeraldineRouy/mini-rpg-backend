@@ -134,7 +134,18 @@ Cela dit, le fait d’écrire un test avant d’écrire le code permet de spéci
 à créer. Cela permet aussi d’aller droit au but pendant que l’on écrit le code et ainsi éviter de potentiellement 
 perdre du temps à s’éparpiller sur des choses qui ne sont pas sûres. 
 
-TODO: RAJOUTER DES CHOSES SI ON A DES DÉCLICS PENDANT LE PROCESSUS.
+
+Couverture des tests 
+====================
+
+Je peux vérifier la couverture des tests dans l'interface d'intelliJ.
+![img.png](img.png)
+
+Il suffit de faire clic droit sur le dossier `java` dans le package `test`.
+Puis cliquer sur More Run/Debug, puis `Run Tests in Java with Coverage`.
+
+On obtient différents pourcentages sur les packages, les classes et les méthodes testés. 
+![img_1.png](img_1.png)
 
 Processus d’implémentation
 ==========================
